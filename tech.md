@@ -11,4 +11,9 @@ There are, as far as I can tell four key points in the technical choices:
 
 ## Constraints imposed by the project objectives
 
-It is 
+## Technological choices
+
+* AngularJS on both clients
+* NodeJS as back end with NPM
+* MongoDB as database (Mongoose) indexed with full text search
+
