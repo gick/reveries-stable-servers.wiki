@@ -25,8 +25,13 @@ In order to favor reusability, learning games should be decomposable into differ
 
 Users should be able to share their resources at any level of granularity. In the current version of ReVeRIES, a resource is either private or public. A private resource can be accessed and modified by the user that created it, while a public resource can be access by all users (the modification right is still only granted to the creator).
 
-
+These functionalities gives us an high level view of the application:
+* Creation of sharable resources imposes a central resource database. In practice, a client server application.
+* Resources structures are complex and likely to change. This is a strong point favoring a document driven database for storing user resources (over a relational database).
+* Future users are not IT experts. Although we can not make hypothesis about their computer working environment. To reduce the development cost while not limiting the app to a specific OS, a web based application seems reasonable.        
       
+## Design constraints
+
 
 ## Technological choices
 
