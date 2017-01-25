@@ -2,21 +2,15 @@
 
 There are obviously a lot of possibilities in the technical choices for almost any computer science project. The programming paradigm, programming languages, tools and libraries... Making good initials choices is quite crucial, because obviously no-one want to start from scratch after 6 month because of a limitation imposed in this initial choice.
 
-In my opinion, whatever the management think, people who will have to do the job should ultimately have the last word on all technical choices. Given of course that they are able to defend their choice with convincing argument, especially be able to give good counter argument against a different choice.
-
 There are, as far as I can tell four key points in the technical choices:
 
+1. Technology should allow each identified function of the application (functional constraint). In our case, the application users are the serious games designers.   
 
-1. Technology should allow each identified function of the future project (of course)
+1. Technology should allow future work on identified scientific problems. In our case, one important question is to construct a usable repository of mobile learning games elements. Semantic search through this repository is likely to be investigated. (design constraints)
 
-1. Technology should have the adequate level of stability/security required by the project objectives: you probably don't want to use a fancy NoSQL framework for forensic data, on they other hand it can certainly be 
-helpful for a blogging platform.
+1. Technology should allow an easy scalability regarding number of users of the application. This implies that future developments should not be impaired by technological choices. (dev process constraint)
 
-1. Technology should have a large number of users (to ease transition or new recruitment)
-
-1. Technology should allow an easy scalability for the number of users AND for adding new 
-
-## Constraints imposed by the project objectives
+## Functional constraints in ReVeRIES authoring tool
 **ReVeRIES authoring tool** main objective is to allow non IT expert to design _mobile learning games_. A _mobile learning game_ being, in that context, represented by a JSON schema conform to a mobile learning game metamodel.
 
 In order to favor reusability, learning games should be decomposable into different reusable components. We identified differents level of granularity for learning game components:
@@ -29,7 +23,9 @@ In order to favor reusability, learning games should be decomposable into differ
 
 4. Mobile learning games  : requires unit games and [[post-conditions|postconditions]]
 
-Users should be able to share their resources at any level of granularity
+Users should be able to share their resources at any level of granularity. In the current version of ReVeRIES, a resource is either private or public. A private resource can be accessed and modified by the user that created it, while a public resource can be access by all users (the modification right is still only granted to the creator).
+
+
       
 
 ## Technological choices
